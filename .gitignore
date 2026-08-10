@@ -1,0 +1,35 @@
+# Secrets / environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+myenv/
+
+# Node
+node_modules/
+.opencode/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.eggs/
